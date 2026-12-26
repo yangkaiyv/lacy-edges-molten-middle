@@ -2,6 +2,9 @@
 
 Writes the recipe (153 characters, under the 160 limit) to
 /output/entry.txt, as the make.fun program/v1 harness expects.
+The patty is smashed paper-thin so its edges crisp lacy, and the
+American cheese melts in steam rather than on dry heat, the way
+the classic fast-food original stays molten in the middle.
 """
 
 import os
